@@ -1,0 +1,11 @@
+{
+  "name": "sf-simulator",
+  "version": "1.0.0",
+  "main": "publisher.js",
+  "scripts": {
+    "start": "node publisher.js"
+  },
+  "dependencies": {
+    "mqtt": "^4.3.7"
+  }
+}

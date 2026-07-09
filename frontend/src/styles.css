@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Barlow+Condensed:wght@400;500;600;700&family=DM+Mono:wght@400;500;700&family=Nunito:wght@400;600;700&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#07100d;color:#bfead5;font-family:'Nunito', 'Barlow', sans-serif}
+html{font-family:'Nunito', 'Barlow', sans-serif}
+h1,h2,h3,h4,h5,h6{font-family:'Barlow Condensed', sans-serif;letter-spacing:0.04em}
+.card, .metric, button, .badge, .log{font-family:'Barlow', sans-serif}
+.metric{flex:1;padding:14px;background:rgba(10,20,15,0.6);border-radius:8px;text-align:center;border:1px solid rgba(80,160,120,0.06)}
+.metric small{color:#9fdab3}
+.log{height:300px;overflow:auto;background:#04100d;padding:10px;border-radius:6px;border:1px solid rgba(80,160,120,0.04);font-family:'DM Mono', monospace;font-size:0.92rem;line-height:1.4}
+.container{max-width:1200px;margin:18px auto;padding:16px}
+.row{display:flex;gap:16px}
+.card{background:linear-gradient(180deg,#0d1412,#07110e);padding:16px;border-radius:10px;border:1px solid rgba(60,120,90,0.08);flex:1}
+.title{display:flex;justify-content:space-between;align-items:center}
+.badge{background:#072a1f;color:#6ef0a3;padding:6px 10px;border-radius:20px;font-weight:700}
+button{font-family:'Barlow', sans-serif}

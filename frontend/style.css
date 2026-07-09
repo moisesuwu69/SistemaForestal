@@ -1,0 +1,8 @@
+*{box-sizing:border-box;font-family:Inter,Arial, sans-serif;margin:0;padding:0}
+body{background:#0b0f0d;color:#bfead5}
+.container{max-width:1200px;margin:24px auto;padding:16px}
+.row{display:flex;gap:16px}
+.card{background:#0f1814;padding:16px;border-radius:8px;border:1px solid #173228;flex:1}
+.metrics{display:flex;gap:12px}
+.metric{flex:1;padding:12px;background:#08120f;border-radius:6px;text-align:center}
+.log{height:300px;overflow:auto;background:#06110f;padding:8px;border-radius:6px}
